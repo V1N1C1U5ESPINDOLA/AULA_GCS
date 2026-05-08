@@ -1,0 +1,5 @@
+- requisitos_funcionis.md v1.0.0
+- requisitos_nao_funcionais.md v1.0.0
+- build.sh v1.0.0
+- main.py v1.0.0
+- requirements.txt v1.0.0
